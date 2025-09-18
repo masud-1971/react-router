@@ -1,0 +1,107 @@
+{
+  "jobs": [
+    {
+      "id": "4193042800",
+      "title": "Software Engineer (L4/L5), Android Games SDK",
+      "companyName": "Netflix",
+      "linkedinCompanyName": "netflix",
+      "location": "United States",
+      "postedTimeAgo": "3 weeks ago",
+      "datePosted": "2025-04-18"
+    },
+    {
+      "id": "4224011745",
+      "title": "Android Engineer (Kotlin)",
+      "companyName": "Wispr Flow",
+      "linkedinCompanyName": "wisprflow",
+      "location": "San Francisco, CA",
+      "postedTimeAgo": "4 days ago",
+      "datePosted": "2025-05-05"
+    },
+    {
+      "id": "4027610435",
+      "title": "Software Engineer, Android",
+      "companyName": "Notion",
+      "linkedinCompanyName": "notionhq",
+      "location": "San Francisco, CA",
+      "postedTimeAgo": "3 weeks ago",
+      "datePosted": "2025-04-19"
+    },
+    {
+      "id": "4223026954",
+      "title": "Game Developer - Kotlin",
+      "companyName": "Veracity Software Inc",
+      "linkedinCompanyName": "veracitysoftwareinc",
+      "location": "New Jersey, United States",
+      "postedTimeAgo": "4 weeks ago",
+      "datePosted": "2025-04-12"
+    },
+    {
+      "id": "4225543632",
+      "title": "Mobile App Developer",
+      "companyName": "Shift Robotics",
+      "linkedinCompanyName": "shift-robotics",
+      "location": "Austin, TX",
+      "postedTimeAgo": "3 weeks ago",
+      "datePosted": "2025-04-12"
+    },
+    {
+      "id": "4210798843",
+      "title": "Software Engineer, Kotlin - AI Training (Freelance, Remote)",
+      "companyName": "Alignerr",
+      "linkedinCompanyName": "alignerr",
+      "location": "San Francisco, CA",
+      "postedTimeAgo": "2 weeks ago",
+      "datePosted": "2025-04-22"
+    },
+    {
+      "id": "4185696149",
+      "title": "Android Engineer",
+      "companyName": "Asana",
+      "linkedinCompanyName": "asana",
+      "location": "New York, NY",
+      "postedTimeAgo": "1 week ago",
+      "datePosted": "2025-05-01"
+    },
+    {
+      "id": "4135556727",
+      "title": "Kotlin - Software Engineer - Tools Development (short-term contract)",
+      "companyName": "Facer",
+      "linkedinCompanyName": "facerio",
+      "location": "Los Angeles, CA",
+      "postedTimeAgo": "3 months ago",
+      "datePosted": "2025-01-27"
+    },
+    {
+      "id": "4194888413",
+      "title": "Senior Backend Engineer- Kotlin/JVM",
+      "companyName": "TheCorporate",
+      "linkedinCompanyName": "the-corporate-b",
+      "location": "New York, NY",
+      "postedTimeAgo": "1 month ago",
+      "datePosted": "2025-04-01"
+    },
+    {
+      "id": "4218887707",
+      "title": "Senior Mobile Developers",
+      "companyName": "Northwestern Medicine",
+      "linkedinCompanyName": "northwestern-medicine",
+      "location": "Chicago, IL",
+      "postedTimeAgo": "1 week ago",
+      "datePosted": "2025-04-30"
+    }
+  ],
+  "meta": {
+    "position": 0,
+    "count": 10,
+    "nextToken": "dG9rZW49MTA7cXVlc..."
+  },
+  "_links": {
+    "self": "/v1/jobs/search?query=kotlin&country=united%20states",
+    "next": "/v1/jobs/search?token=dG9rZW49MTA7cXVlc..."
+  },
+  "errors": [],
+  "warnings": [],
+  "hasError": false,
+  "hasWarning": false
+}
